@@ -1,7 +1,8 @@
 Welcome to the a2pc wiki!
 
 Prerequisites:
-**Python 3.8**
+
+**Python 3.8, pip**
 
 Install:
 ```
